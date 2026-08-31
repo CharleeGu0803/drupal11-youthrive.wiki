@@ -91,7 +91,7 @@ meets those conditions.
   it does not remember why I chose it.
 - Every page carries a **Last updated** date. Undated notes rot silently.
 - **No secrets.** This wiki is as public as the repository. Passwords, hosting
-  details and SSH keys live in Bitwarden. Pages may name where a credential is
+  details and SSH keys can't live in here. Pages may name where a credential is
   stored, never the credential itself.
 - **No unpatched vulnerabilities.** The LO-6.x pages cover method and lessons
   learned. File-and-line detail of unfixed issues stays in a private location
